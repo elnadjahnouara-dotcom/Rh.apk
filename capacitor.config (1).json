@@ -1,0 +1,8 @@
+{
+  "appId": "dz.djelfa.hr.management",
+  "appName": "HR الجلفة",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
